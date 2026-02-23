@@ -95,12 +95,15 @@ function Navbar() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link to="home" smooth={true} duration={500} className="cursor-pointer">
-            <div className="flex items-center gap-2">
+            <motion.div
+              animate={{ y: [0, 10, 0] }}
+              transition={{ repeat: Infinity, duration: 2 }}
+              className="flex items-center gap-2">
               <Droplets className={`w-8 h-8 ${isScrolled ? 'text-primary-600' : 'text-white'}`} />
               <span className={`text-2xl font-bold ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
                 ProPlumb
               </span>
-            </div>
+            </motion.div>
           </Link>
 
           {/* Desktop Navigation */}
