@@ -1,0 +1,27 @@
+{
+  "palettes": [
+    "paper-grey-brass",
+    "paper-grey-brass"
+  ],
+  "types": [
+    "newsreader",
+    "newsreader"
+  ],
+  "dealt": [
+    "newsreader",
+    "schibsted",
+    "hanken"
+  ],
+  "moments": [
+    {
+      "id": "pinned-chapters",
+      "at": "2026-12-04T15:50:47.853Z",
+      "seed": "6e567a5f"
+    },
+    {
+      "id": "picture-develops",
+      "at": "2026-12-04T15:50:47.853Z",
+      "seed": "6e567a5f"
+    }
+  ]
+}

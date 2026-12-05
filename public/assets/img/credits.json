@@ -1,0 +1,135 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f53892282-960.jpg",
+   "files": [
+    "photo-f53892282-500.jpg",
+    "photo-f53892282-960.jpg"
+   ],
+   "id": "f53892282",
+   "alt": "Copper water pipes",
+   "by": "Santeri Viinamäki",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Copper_water_pipes.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f12154183-960.jpg",
+   "files": [
+    "photo-f12154183-500.jpg",
+    "photo-f12154183-960.jpg"
+   ],
+   "id": "f12154183",
+   "alt": "ModCon boiler system",
+   "by": "[Audetat]",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ModCon_boiler_system.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f57511800.jpg",
+   "files": [
+    "photo-f57511800-500.jpg",
+    "photo-f57511800-960.jpg",
+    "photo-f57511800.jpg"
+   ],
+   "id": "f57511800",
+   "alt": "Bathroom Renovation (15459640079)",
+   "by": "marsupium photography",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bathroom_Renovation_(15459640079).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f8267150.jpg",
+   "files": [
+    "photo-f8267150-500.jpg",
+    "photo-f8267150-960.jpg",
+    "photo-f8267150.jpg"
+   ],
+   "id": "f8267150",
+   "alt": "Handyman heavy duty drain cleaning machine",
+   "by": "Tomwsulcer",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Handyman_heavy_duty_drain_cleaning_machine.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f107345524.jpg",
+   "files": [
+    "photo-f107345524-500.jpg",
+    "photo-f107345524-960.jpg",
+    "photo-f107345524.jpg"
+   ],
+   "id": "f107345524",
+   "alt": "Messschieber misst Rohrinnendurchmesser",
+   "by": "Rhetos",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Messschieber_misst_Rohrinnendurchmesser.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f9023030.jpg",
+   "files": [
+    "photo-f9023030-500.jpg",
+    "photo-f9023030-960.jpg",
+    "photo-f9023030.jpg"
+   ],
+   "id": "f9023030",
+   "alt": "Copper pipes with and without fibreglass insulation asj",
+   "by": "Achim Hering",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Copper_pipes_with_and_without_fibreglass_insulation_asj.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f4238914-500.jpg",
+   "files": [
+    "photo-f4238914-500.jpg"
+   ],
+   "id": "f4238914",
+   "alt": "SinkPlumbing",
+   "by": "KVDP",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:SinkPlumbing.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f17129694-960.jpg",
+   "files": [
+    "photo-f17129694-500.jpg",
+    "photo-f17129694-960.jpg"
+   ],
+   "id": "f17129694",
+   "alt": "Pipe Wrench",
+   "by": "Jayess",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Pipe_Wrench.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f6598173.jpg",
+   "files": [
+    "photo-f6598173-500.jpg",
+    "photo-f6598173-960.jpg",
+    "photo-f6598173.jpg"
+   ],
+   "id": "f6598173",
+   "alt": "Bathroom sink",
+   "by": "Chris McKenna ( Thryduulf )",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bathroom_sink.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
