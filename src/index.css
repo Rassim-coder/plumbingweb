@@ -1,6 +1,17 @@
 /* The palette and the kit's stylesheets live in index.html, before the first paint.
    Only page-specific rules belong here. */
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 /* services: the photograph beside the list, as tall as the list allows */
 .develop {
   margin: 0;
