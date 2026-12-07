@@ -93,6 +93,25 @@ The optimized files will be in the `dist/` folder.
 npm run preview
 ```
 
+## 🔍 SEO
+
+Search and social metadata is configured in `index.html`:
+
+- Canonical URL and `index, follow` robots directives
+- Open Graph and Twitter/X card tags with an absolute share image
+- `Plumber`, `WebSite` and `WebPage` JSON-LD structured data
+- Preloaded hero image for a faster Largest Contentful Paint
+- `robots.txt`, `sitemap.xml` and `site.webmanifest` in `public/`
+- A `<noscript>` fallback describing the business and services
+
+**Before launch**, replace the placeholder domain `https://proplumb.example` with the real domain in:
+
+- `index.html` (canonical, Open Graph, Twitter and JSON-LD URLs)
+- `public/robots.txt` (sitemap URL)
+- `public/sitemap.xml` (`<loc>`)
+
+The page content is rendered by React on the client. Search engines that run JavaScript will index it, but for the most reliable indexing add prerendering (for example `vite-plugin-prerender` or `react-snap`) so the section markup ships in the initial HTML.
+
 ## 🎨 Customization
 
 ### Change Colors

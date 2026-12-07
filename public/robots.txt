@@ -1,0 +1,18 @@
+# ProPlumb robots.txt
+# Replace https://proplumb.example with the production domain before launch.
+
+User-agent: *
+Allow: /
+
+# Keep design-kit demo and reference pages out of search results.
+Disallow: /assets/icons/demo.html
+Disallow: /assets/icons/demo/
+Disallow: /assets/effects/gallery.html
+Disallow: /assets/effects/lab.html
+Disallow: /assets/backgrounds/demo.html
+Disallow: /assets/backgrounds/check.html
+Disallow: /assets/moments/pinned-chapters/demo.html
+Disallow: /assets/moments/picture-develops/demo.html
+Disallow: /assets/moments/picture-develops/demo-film.html
+
+Sitemap: https://proplumb.example/sitemap.xml

@@ -1,0 +1,19 @@
+{
+  "name": "ProPlumb: plumbing repairs and installations",
+  "short_name": "ProPlumb",
+  "description": "Plumbing repairs, leaks, drains, water heaters, commercial pipework and bathroom installations.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#e8e8e3",
+  "theme_color": "#e8e8e3",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
